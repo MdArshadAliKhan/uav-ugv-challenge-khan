@@ -1,0 +1,24 @@
+# ROS 2 build outputs
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Temporary and backup files
+*.bak
+*.before_final
+tracker_backup.py
+
+# Editor files
+.vscode/
+.idea/
+
+# Root-level temporary logs
+/log/
+
+# Previous submission archive
+/AlfaisalX_UAV_UGV_Submission.zip
